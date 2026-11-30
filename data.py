@@ -14,12 +14,14 @@ RESUME_PDF = "assets/resume.pdf"   # put your resume PDF here
 LINKS = {
     "GitHub": "https://github.com/suhasdhande04",
     "LinkedIn": "https://www.linkedin.com/in/suhas-dhande-94085722b",
+    "YouTube": "https://www.youtube.com/@GeniusChronicles04",
     "Email": "mailto:suhasdhande820@gmail.com",
 }
 
 ABOUT = [
     "I'm a BS student in Computer Science and Data Analytics at IIT Patna. I like "
     "taking an idea from a rough sketch to something people can actually use.",
+    "Outside code, I run Genius Chronicles, a YouTube documentary channel with 16K+ subscribers. "
     "Most of my work is in Python: Flask for web apps, pandas and Matplotlib "
     "for data, and libraries like Whisper and MoviePy for automation. I'm "
     "looking for internships and entry-level roles in software development and data.",
@@ -27,8 +29,8 @@ ABOUT = [
 
 STATS = [
     ("4", "Projects built"),
-    ("12+", "Tools & libraries"),
-    ("IIT", "Patna"),
+    ("16K+", "YouTube subscribers"),
+    ("1.9M+", "Video views"),
 ]
 
 SKILLS = {
@@ -39,6 +41,17 @@ SKILLS = {
 }
 
 PROJECTS = [
+    {
+        "title": "Genius Chronicles",
+        "subtitle": "YouTube documentary channel - founder & creator",
+        "tags": ["Research", "Scripting", "Video Production", "Analytics"],
+        "points": [
+            "Marathi and Hindi documentaries on Indian history, science and engineering.",
+            "Grew from zero to 16K+ subscribers and 1.9M+ views since Nov 2023 across 249 videos.",
+            "Top videos: Koyna Dam (390K views), Indira Gandhi (230K), Emperor Ashoka (209K).",
+        ],
+        "links": {"Channel": "https://www.youtube.com/@GeniusChronicles04"},
+    },
     {
         "title": "Bridge Care",
         "subtitle": "Hospital Management System - team capstone",
