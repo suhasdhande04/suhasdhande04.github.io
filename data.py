@@ -3,7 +3,7 @@
 # and index.html will be regenerated.
 
 NAME = "Suhas Dhande"
-TAGLINE = "BS Computer Science & Data Analytics @ IIT Patna"
+TAGLINE = "BS-MS Computer Science & Data Analytics @ IIT Patna"
 INTRO = (
     "I build practical things with Python - web apps, data tools and small "
     "automations. Currently strengthening my DSA and learning machine learning."
@@ -18,7 +18,7 @@ LINKS = {
 }
 
 ABOUT = [
-    "I'm a Computer Science and Data Analytics student at IIT Patna. I like "
+    "I'm a BS-MS student in Computer Science and Data Analytics at IIT Patna. I like "
     "taking an idea from a rough sketch to something people can actually use.",
     "Most of my work is in Python: Flask for web apps, pandas and Matplotlib "
     "for data, and libraries like Whisper and MoviePy for automation. I'm "
@@ -90,7 +90,7 @@ PROJECTS = [
 EDUCATION = [
     {
         "place": "Indian Institute of Technology Patna",
-        "degree": "BS, Computer Science and Data Analytics",
-        "years": "2025 - Present",
+        "degree": "BS-MS, Computer Science and Data Analytics",
+        "years": "Aug 2025 - Present (3rd semester)",
     },
 ]
